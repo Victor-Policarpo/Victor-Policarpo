@@ -3,7 +3,7 @@
 
 <img align="right" alt="" height="200px" src="https://i.imgur.com/FHZlgzI.gif">
 
-<p>Desenvolvedor backend com foco em Java e Spring Boot, experiência na construção de APIs REST seguras e implementação de regras de negócio. Também possuo experiência com React e TypeScript para desenvolvimento de aplicações fullstack, além de Docker, PostgreSQL e deploy de aplicações em AWS.</p>
+<p>AI Software Engineer com experiência na construção de arquiteturas backend em Java (Spring Boot) e integração de soluções de IA Generativa com Python (FastAPI, LangChain e LangGraph). Desenvolvo Agentes de IA, pipelines de RAG (pgvector) e aplicações fullstack com React e TypeScript, além de deploy em AWS com Docker e PostgreSQL.</p>
 
 <h3 align="left">Connect with me!</h3>
 
